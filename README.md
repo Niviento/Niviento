@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hello, I am Niviento.
 
-<!--
-**Niviento/Niviento** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**I love making music and i love [Resident Evil Village](https://www.residentevil.com/village/us/locations/village.html).**
 
-Here are some ideas to get you started:
+My whole name is built around it.
+**Niviento** = The first two letters of my real name **(Ni)** + the last six letters of Beneviento **(viento)** from the game.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I mostly make dub techno. Here are some examples (not my own tracks):
+
+- [Track 1](https://open.spotify.com/track/4AISkwfzFCwmmYdNHLI12o)
+- [Track 2](https://open.spotify.com/track/7kYhoD6RnKgry2nSkXDSHS) 
+- [Track 3](https://open.spotify.com/track/1ICnQ2EMD8TAIHBUoJ0F0A) <-- From this list, my favourite.
+
+## What you'll find here
+
+- DSP Development
+- All kinds of stuff with Resident Evil Village (impulse responses, for example)
+- Mostly C++ and Python
+
