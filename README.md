@@ -1,4 +1,4 @@
-## Hello, I am Niviento.
+## Hello, I am Niviento. 👋
 
 ### Ableton Live | Stats (synced every 15 sec)
 
