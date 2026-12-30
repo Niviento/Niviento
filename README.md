@@ -18,7 +18,6 @@ I mostly make dub techno. Here are some examples (not my own tracks):
 - DSP Development
 - All kinds of stuff with Resident Evil Village (impulse responses, for example)
 - Mostly C++ and Python
-
 <br>
 
 ### Ingame-Stats (synced every 1 min)
