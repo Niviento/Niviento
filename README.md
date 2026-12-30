@@ -1,5 +1,11 @@
 ## Hello, I am Niviento.
 
+### Ableton Live | Stats (synced every 15 sec)
+
+![Ableton Live – Lifetime Statistics](https://raw.beneviento.com/statistics/ableton/badges/row-1.svg)
+![Ableton Live – Musical Statistics](https://raw.beneviento.com/statistics/ableton/badges/row-2.svg)
+![Ableton Live – Favourite Plugins](https://raw.beneviento.com/statistics/ableton/badges/row-3.svg)
+
 **I love making music and i love [Resident Evil Village](https://www.residentevil.com/village/us/locations/village.html).**
 
 My whole name is built around it.<br>
@@ -23,3 +29,9 @@ I mostly make dub techno. Here are some examples (not my own tracks):
 ### Resident Evil: Village | Ingame-Stats (synced every 1 min)
 
 ![Resident Evil Village – Lifetime Statistics](https://raw.beneviento.com/statistics/badges.svg)
+
+### Ableton Live | Production-Stats (synced every 15 sec)
+
+![Ableton Live – Lifetime Statistics](https://raw.beneviento.com/statistics/ableton/badges/row-1.svg)
+![Ableton Live – Musical Statistics](https://raw.beneviento.com/statistics/ableton/badges/row-2.svg)
+![Ableton Live – Favourite Plugins](https://raw.beneviento.com/statistics/ableton/badges/row-3.svg)
