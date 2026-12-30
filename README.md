@@ -5,6 +5,8 @@
 My whole name is built around it.<br>
 **Niviento** = The first two letters of my real name **(Ni)** + the last six letters of Beneviento **(viento)** from the game.
 
+
+
 I mostly make dub techno. Here are some examples (not my own tracks):
 
 - [Track 1](https://open.spotify.com/track/4AISkwfzFCwmmYdNHLI12o)
@@ -17,3 +19,8 @@ I mostly make dub techno. Here are some examples (not my own tracks):
 - All kinds of stuff with Resident Evil Village (impulse responses, for example)
 - Mostly C++ and Python
 
+<br>
+
+### Ingame-Stats (synced every 1 min)
+
+![Resident Evil Village – Lifetime Statistics](https://raw.beneviento.com/statistics/badges.svg)
