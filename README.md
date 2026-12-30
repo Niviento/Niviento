@@ -17,7 +17,7 @@ I mostly make dub techno. Some tracks that inspire me:
 - All kinds of stuff around Resident Evil Village (impulse responses, for example)
 - Mostly C++ and Python
 
-### Ableton Live | Stats (synced every 15 sec)
+### Ableton Live | Stats since 30.12.2026 (synced every 15 sec)
 
 ![Ableton Live – Lifetime Statistics](https://raw.beneviento.com/statistics/ableton/badges/row-1.svg)
 ![Ableton Live – Musical Statistics](https://raw.beneviento.com/statistics/ableton/badges/row-2.svg)
